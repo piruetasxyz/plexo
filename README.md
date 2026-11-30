@@ -4,6 +4,8 @@ Multiplexor de 6 potenciómetros para Raspberry Pi Pico.
 
 Usa un 74HC4051 (multiplexor analógico de 8 canales) para leer 6 potenciómetros con una sola entrada analógica (ADC) de la Pico y 3 pines digitales de selección.
 
+Render 3D de la placa girando: [`docs/videos/plexo-placa-3d-giro.mp4`](docs/videos/plexo-placa-3d-giro.mp4) (se genera solo con GitHub Actions). Esquemático, capas y renders en el sitio de popucompus: <https://piruetas.xyz/popucompus/placas/plexo-v-0-rev-a/>.
+
 ## Componentes
 
 | Referencia | Valor | Encapsulado | Notas |
@@ -78,3 +80,5 @@ while True:
 ## Archivos
 
 - `plexo-v-0-rev-a/`: proyecto de KiCad (esquemático y PCB).
+- `kicad-retrata.yml`: la revisión activa, de donde se renderiza el video.
+- `docs/videos/`: el video de la placa girando.

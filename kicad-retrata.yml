@@ -1,0 +1,7 @@
+# Revisión activa de la placa. La lee el workflow girar-placa.yml de
+# popucompus (https://github.com/piruetasxyz/popucompus) para renderizar el
+# video de la placa girando. Ruta relativa a la raíz del repositorio, sin
+# extensión. Al cambiar de revisión, actualizar aquí (rev-a → rev-b).
+modulos:
+  - nombre: plexo
+    proyecto: plexo-v-0-rev-a/plexo-v-0-rev-a

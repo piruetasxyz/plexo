@@ -1,0 +1,25 @@
+name: Girar placa
+
+# Renderiza el video de la placa girando, con el estilo estándar de
+# popucompus, en docs/videos/plexo-placa-3d-giro.mp4, y hace commit si
+# cambia. La placa se lee de "proyecto" en kicad-retrata.yml. El estilo y
+# los pasos están en
+# https://github.com/piruetasxyz/popucompus/blob/main/.github/workflows/girar-placa.yml
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  girar:
+    if: github.repository == 'piruetasxyz/plexo'
+    uses: piruetasxyz/popucompus/.github/workflows/girar-placa.yml@main
+    secrets: inherit
